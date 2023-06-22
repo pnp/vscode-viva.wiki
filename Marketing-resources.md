@@ -12,3 +12,4 @@
 - [Use the Viva Connection Toolkit scenarios to create your solution](https://www.youtube.com/watch?v=OmFKAw0g61w&list=PLR9nK3mnD-OW1XNbtsHiFDG___W8wnfHp&index=7) - Hugo Bernier 15.03.2023
 - [Deploy and publish your Viva Connections extensibility to production](https://www.youtube.com/watch?v=ifOj6M7Qpf4&list=PLR9nK3mnD-OW1XNbtsHiFDG___W8wnfHp&index=8) - Vesa Juvonen 15.03.2023
 - [Using Viva Connections Toolkit with any SPFx solution](https://www.youtube.com/watch?v=UlB3c6-8g_A&list=PLR9nK3mnD-OW1XNbtsHiFDG___W8wnfHp&index=9) - Vesa Juvonen 15.03.2023
+- [Introduction to new Viva Connections Toolkit VS Code extension to streamline your development](https://www.youtube.com/watch?v=UHmwy4q9CS0) - Elio Struyf 31.08.2022
