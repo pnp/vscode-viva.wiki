@@ -6,10 +6,6 @@
 
 🏗️ work in progress 👨‍💻, stay tuned for new content to arrive 👀
 
-## 👷‍♂️ Build and extend 
-
-🏗️ work in progress 👨‍💻, stay tuned for new content to arrive 👀
-
 ## 🦾 Pipelines
 
 Currently in the project we have 3 pipelines:
