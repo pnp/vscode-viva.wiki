@@ -30,7 +30,11 @@ Viva Connections Toolkit allows the creation of a new SPFx project using the sam
 
 ## Login to your tenant and retrieve environment details
 
-🏗️ work in progress 👨‍💻, stay tuned for new content to arrive 👀
+The extension also allows you to log in to your Microsoft 365 tenant using [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/). Thanks to that the extension will retrieve helpful URLs from your tenant like the link to SharePoint and App Catalog.
+
+Login-in is also required for some actions to work properly like the deploy action.
+
+Additionally, when an SPFx project is opened the extension will check serve.json file and suggest updating it to set the initialPage property based on the currently logged-in tenant.
 
 ## Gulp tasks
 
