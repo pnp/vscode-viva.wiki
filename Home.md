@@ -7,7 +7,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
 ## 🔍 What you may find on the wiki
 
 - [Get started](https://github.com/pnp/vscode-viva/wiki/Get-started) - Check out how to download and get started with Viva Connections Toolkit
-- [How to](https://github.com/pnp/vscode-viva/wiki/How-to) 🏗️ work in progress 👨‍💻 - Get to know all the extension features
+- [How to](https://github.com/pnp/vscode-viva/wiki/How-to) - Get to know all the extension features
 - [Marketing resources](https://github.com/pnp/vscode-viva/wiki/Marketing-resources) - Take w while to recheck the articles and movies presenting the tool in action
 - [Technical reference](https://github.com/pnp/vscode-viva/wiki/Technical-reference) 🏗️ work in progress 👨‍💻 - Get into the technical details of the tool 
 
