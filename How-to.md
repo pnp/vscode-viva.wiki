@@ -57,4 +57,20 @@ The help and feedback section is a group of links that will redirect the user to
 
 ## Commands
 
-🏗️ work in progress 👨‍💻, stay tuned for new content to arrive 👀
+ID | Title | Keyboard Shortcuts | Menu Contexts
+-- | -- | -- | --
+viva-connections-toolkit.checkDependencies | Check dependencies |   |  
+viva-connections-toolkit.installDependencies | Install dependencies |   |  
+viva-connections-toolkit.createProject | Create new project |   |  
+viva-connections-toolkit.addToProject | Add component to project |   | commandPalette
+viva-connections-toolkit.executeTerminalCommand | Execute terminal command |   | commandPalette
+viva-connections-toolkit.upgradeSolution | Upgrade solution to latest SPFx version |   | commandPalette
+viva-connections-toolkit.deploySolution | Viva Connections Toolkit: Deploy the solution |   | explorer/context
+viva-connections-toolkit.showACESampleGallery | Viva Connections Toolkit: Open the Adaptive Card Extensions (ACEs) Samples gallery |   |  
+viva-connections-toolkit.showACEScenariosGallery | Viva Connections Toolkit: Open the Adaptive Card Extensions (ACEs) Scenarios gallery |   |  
+viva-connections-toolkit.showExtensionsSampleGallery | Viva Connections Toolkit: Open the SharePoint Framework Client-Side Web Part Samples gallery |   |  
+viva-connections-toolkit.showWebpartSampleGallery | Viva Connections Toolkit: Open the SharePoint Framework Extensions Samples gallery |   |  
+viva-connections-toolkit.validateSolution | Validate current solution |   | commandPalette
+viva-connections-toolkit.login | Sign in to M365 |   |  
+viva-connections-toolkit.logout | Sign out from M365 |   | view/item/context
+
