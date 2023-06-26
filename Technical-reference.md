@@ -4,7 +4,54 @@
 
 ## 📃 Solution details 
 
-🏗️ work in progress 👨‍💻, stay tuned for new content to arrive 👀
+The project is a VS Code extension that uses many topical VS Code extension components like panels, providers, commands, webviews etc. 
+
+### Project structure
+
+The main definition of the project is (as always) in the `package.json` file. Besides the dependencies in that file we may find most of the VS Code extension capabilities (some almost fully defined like welcome experience or commands) and details present in the VS Code marketplace.
+
+```
+├── assets // Keeps all the graphical files connected to the project (either used in the extension or in docs)
+│   └── images // Keeps images used in readme file
+├── data // Keeps .json files which store info about all the samples or scenarios of a given PnP sample gallery repo
+├── scripts // Keeps all the scripts used for maintenance or in pipelines
+├── src 
+│   ├── constants 
+│   ├── models
+│   ├── panels // Panels are the sections you see in the action pane. Here we decide if we show welcome experience or the SPFx project panels and what is their behavior
+│   ├── providers
+│   ├── services // Groups functionalities dedicated to a specific feature or service (like Scaffolder)
+│   ├── utils // Groups all small helper methods
+│   ├── webivew // Groups all webviews used in this extension 
+│   └── extension.ts // Main point of the extension that runs on start and registers all other components
+├── syntaxes
+├──  webpack
+├── .eslintrc.json
+├── .vscodeignore
+├── postcss.config.js
+├── tailwind.config.js
+└──  tsconfig.json
+```
+
+### Tech used
+
+The extension was developed using the following tech:
+
+- CLI for Microsoft 365
+- React.js
+- TypeScript
+- tailwindcss
+- webpack
+
+### Extension Capabilities
+
+The extension uses the following VS Code extension capabilities:
+
+- [commands](https://code.visualstudio.com/api/ux-guidelines/command-palette)
+- [notifications](https://code.visualstudio.com/api/ux-guidelines/notifications)
+- [webviews](https://code.visualstudio.com/api/ux-guidelines/webviews)
+- [extending activity bar](https://code.visualstudio.com/api/ux-guidelines/activity-bar)
+- [panel](https://code.visualstudio.com/api/ux-guidelines/panel)/[views](https://code.visualstudio.com/api/ux-guidelines/views) in activity bar
 
 ## 🦾 Pipelines
 
