@@ -6,7 +6,7 @@
 
 The project is a VS Code extension that uses many topical VS Code extension components like panels, providers, commands, webviews etc. 
 
-### Project structure
+### 👉 Project structure
 
 The main definition of the project is (as always) in the `package.json` file. Besides the dependencies in that file we may find most of the VS Code extension capabilities (some almost fully defined like welcome experience or commands) and details present in the VS Code marketplace.
 
@@ -33,7 +33,7 @@ The main definition of the project is (as always) in the `package.json` file. Be
 └──  tsconfig.json
 ```
 
-### Tech used
+### 👉 Tech used
 
 The extension was developed using the following tech:
 
@@ -43,7 +43,7 @@ The extension was developed using the following tech:
 - tailwindcss
 - webpack
 
-### Extension Capabilities
+### 👉 Extension Capabilities
 
 The extension uses the following VS Code extension capabilities:
 
