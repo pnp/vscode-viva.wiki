@@ -50,22 +50,41 @@ One of the sections of the extension shows all possible Gulp tasks one may run o
 
 ## 7️⃣ Actions
 
-The actions section allows unique functionalities that may significantly boost productivity when working with SPFx project. It is possible to:
+The actions section allows unique functionalities that may significantly boost productivity when working with SPFx projects.
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/004c79d5-3e8d-4d11-8b6c-3520bd9eadda)
+
+It is possible to:
 
 ### Upgrade project
 
-Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension
+Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension.
 
+### Validate current project
 
-- **Validate current project** - uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version
-- **Rename current project** - uses CLI for Microsoft 365 to rename your project in the following places: package.json, .yo-rc.json, package-solution.json, deploy-azure-storage.json and README.md. When specified it will also generate a new solution ID.
-- **Grant API permissions** - uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project
-- **Deploy project** - this action will only work when the user is logged in to tenant and the sppkg file is present. The action will deploy the project to the tenant app catalog.
-- **Add new component** - allows scaffolding a new SPFx project as a new component of the currently opened project
-- **CI/CD GitHub Workflow** - this action will allow you to generate yaml GitHub workflow that uses CLI for Microsoft 365 GitHub actions to bundle, package, and deploy your project to an app catalog on every code push. It uses CLI for Microsoft 365 under the hood.
-- **Open sample/scenario galleries of the SPFx web part, extensions or ACEs projects**
+Uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version.
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/004c79d5-3e8d-4d11-8b6c-3520bd9eadda)
+### Rename current project
+
+Uses CLI for Microsoft 365 to rename your project in the following places: package.json, .yo-rc.json, package-solution.json, deploy-azure-storage.json and README.md. When specified it will also generate a new solution ID.
+
+### Grant API permissions
+
+Uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project.
+
+### Deploy project 
+
+This action will only work when the user is logged in to tenant and the sppkg file is present. The action will deploy the project to the tenant app catalog.
+
+### Add new component
+
+Allows scaffolding a new SPFx project as a new component of the currently opened project.
+
+### CI/CD GitHub Workflow
+
+This action will allow you to generate yaml GitHub workflow that uses CLI for Microsoft 365 GitHub actions to bundle, package, and deploy your project to an app catalog on every code push. It uses CLI for Microsoft 365 under the hood.
+
+### Open sample/scenario galleries of the SPFx web part, extensions or ACEs projects
 
 ## 8️⃣ Help and feedback section
 
