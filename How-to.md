@@ -51,7 +51,12 @@ One of the sections of the extension shows all possible Gulp tasks one may run o
 ## 7️⃣ Actions
 
 The actions section allows unique functionalities that may significantly boost productivity when working with SPFx project. It is possible to:
-- **Upgrade project** - uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension
+
+### Upgrade project
+
+Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension
+
+
 - **Validate current project** - uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version
 - **Rename current project** - uses CLI for Microsoft 365 to rename your project in the following places: package.json, .yo-rc.json, package-solution.json, deploy-azure-storage.json and README.md. When specified it will also generate a new solution ID.
 - **Grant API permissions** - uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project
