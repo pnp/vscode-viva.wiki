@@ -9,4 +9,4 @@ After you install the extension you will get the latest major version but it is 
 
 💬 Please be sure to provide feedback opening a [discussion](https://github.com/pnp/vscode-viva/discussions).
 
-🐞 If you noticed a bug please do not hesitate to open an [issue](https://github.com/pnp/vscode-viva/issues) and let us know so we may fix it ASAP 👍 
+🐞 If you noticed a bug please do not hesitate to open an [issue](https://github.com/pnp/vscode-viva/issues/new/choose) and let us know so we may fix it ASAP 👍 
