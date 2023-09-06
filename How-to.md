@@ -52,7 +52,7 @@ One of the sections of the extension shows all possible Gulp tasks one may run o
 
 The actions section allows unique functionalities that may significantly boost productivity when working with SPFx projects.
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/004c79d5-3e8d-4d11-8b6c-3520bd9eadda)
+![image](https://github.com/pnp/vscode-viva/assets/58668583/ce996bf8-3b30-4ab8-be79-c5d5d47adc2c)
 
 It is possible to:
 
@@ -60,9 +60,13 @@ It is possible to:
 
 Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension.
 
+![image](https://github.com/pnp/vscode-viva/assets/58668583/b254ff5c-d81f-42b5-82dd-a424938323ca)
+
 ### Validate current project
 
 Uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version.
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/ed07551b-d38d-4869-9a81-9ea96cf4ed66)
 
 ### Rename current project
 
@@ -90,7 +94,7 @@ This action will allow you to generate yaml GitHub workflow that uses CLI for Mi
 
 The help and feedback section is a group of links that will redirect the user to documentation, learning paths, ACE designer, MS Graph Explorer, PnP Discord channel, Viva Connections Toolkit repo, and many more.
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/61a87f0b-5586-4015-8bb4-29a5eed6225d)
+![image](https://github.com/pnp/vscode-viva/assets/58668583/2e3fabd2-7831-4b12-bc52-136ae557e628)
 
 ## 📃 Commands
 
