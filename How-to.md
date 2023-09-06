@@ -78,19 +78,31 @@ Uses CLI for Microsoft 365 to rename your project in the following places: packa
 
 Uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project.
 
+![image](https://github.com/pnp/vscode-viva/assets/58668583/a3d8ed6a-2926-4d9d-bea7-bd31037b4846)
+
 ### Deploy project 
 
 This action will only work when the user is logged in to tenant and the sppkg file is present. The action will deploy the project to the tenant app catalog.
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/f5785795-0563-4e6e-904c-d26dce4a28a5)
 
 ### Add new component
 
 Allows scaffolding a new SPFx project as a new component of the currently opened project.
 
+![image](https://github.com/pnp/vscode-viva/assets/58668583/3ddf48b1-3e72-404f-8313-fb1ff0de1f80)
+
 ### CI/CD GitHub Workflow
 
 This action will allow you to generate yaml GitHub workflow that uses CLI for Microsoft 365 GitHub actions to bundle, package, and deploy your project to an app catalog on every code push. It uses CLI for Microsoft 365 under the hood.
 
+![ezgif com-video-to-gif](https://github.com/pnp/vscode-viva/assets/58668583/89f68cc1-8f73-4605-9c1e-86713e57077a)
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/d42b61f4-6564-44b3-99b3-ea829ba51b17)
+
 ### Open sample/scenario galleries of the SPFx web part, extensions or ACEs projects
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/4b24089a-f65d-46e0-aeba-1c2715b5296e)
 
 ## 8️⃣ Help and feedback section
 
