@@ -8,11 +8,11 @@ Directly from this view, you may create a new project from scratch or from an ex
 
 It is also possible to open an already existing project using `Open folder` button.
 
-Last but not least it is possible to check your local workspace for the needed global dependencies to develop SPFx solution, like the correct Node version, gulp, yeoman etc. and install them if needed.
+Last but not least it is possible to check your local workspace for the needed global dependencies to develop the SPFx project, like the correct Node version, gulp, yeoman etc., and install them if needed.
 
 ## 2️⃣ Validate and set up a local workspace
 
-The VS Code extension allows you to validate if your local workspace meets the needed requirements in order to develop SPFx solution. If some requirement is not met then it is possible to install them using the `install` button. The extension check for the correct Node version and if `gulp-cli`, `yo`, `@microsoft/generator-sharepoint` are installed as well.
+The VS Code extension allows you to validate if your local workspace meets the needed requirements in order to develop an SPFx project. If some requirement is not met then it is possible to install them using the `install` button. The extension checks for the correct Node version and if `gulp-cli`, `yo`, `@microsoft/generator-sharepoint` are installed as well.
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/3066246c-422f-451c-837b-d75d7fe8ec2b)
 
@@ -22,7 +22,7 @@ Using the VS Code extension you may browse and pick the sample you are intereste
 
 ![create-base-on-spfx-webpart](https://github.com/pnp/vscode-viva/assets/58668583/ab81ff4b-d1ae-40cd-94a0-a59fadddfd69)
 
-## 4️⃣ Scaffold a new SPFx solution
+## 4️⃣ Scaffold a new SPFx project
 
 Viva Connections Toolkit allows the creation of a new SPFx project using the same scaffolding steps as the Yeoman generator. 
 
@@ -32,38 +32,41 @@ Viva Connections Toolkit allows the creation of a new SPFx project using the sam
 
 The extension also allows you to log in to your Microsoft 365 tenant using [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/). 
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/8f955832-2caf-4b51-84e4-254603ee1ad2)
+![image](https://github.com/pnp/vscode-viva/assets/58668583/4d0f3176-ba88-4a3d-9c8e-6344699780ba)
 
 Thanks to that the extension will retrieve helpful URLs from your tenant like the link to SharePoint main site and tenant level App Catalog as well as site level.
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/7f8f7c59-2c24-488d-92cc-4b9eaa33f1ae)
 
-Login-in is also required for some actions to work properly like the deploy action which allows to upload the .sppkg file to the tenant or site level App Catalog.
+Login-in is also required for some actions to work properly like the deploy action which allows to upload of the .sppkg file to the tenant or site-level App Catalog.
 
 Additionally, when an SPFx project is opened the extension will check serve.json file and suggest updating it to set the initialPage property based on the currently logged-in tenant.
 
 ## 6️⃣ Gulp tasks
 
-One of the sections of the extension shows all possible Gulp tasks one may run on a SPFx solution. The tasks allow you to `clean`, `bundle`, `package`, `serve` the solution with a single click.
+One of the sections of the extension shows all possible Gulp tasks one may run on an SPFx project. The tasks allow you to `clean`, `bundle`, `package`, `serve` the project with a single click.
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/c0ad04e8-631b-4b08-b9b4-93a34e23d706)
 
 ## 7️⃣ Actions
 
-The actions section allows unique functionalities that may significantly boost productivity when working with SPFx solution. It is possible to:
-- Upgrade solution - uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension
-- Validate current project - uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version
-- Deploy solution - this action will only work when the user is logged in to tenant and the sppkg file is present. The action will deploy the solution to the tenant app catalog.
-- Add new component - allows to scaffold a new SPFx project as new component of the currently opened solution
-- +Open sample/scenario galleries of the SPFx web part, extensions or ACEs projects
+The actions section allows unique functionalities that may significantly boost productivity when working with SPFx project. It is possible to:
+- **Upgrade project** - uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension
+- **Validate current project** - uses CLI for Microsoft 365 to create a `.md` report validation report against the currently used in the project SPFx version
+- **Rename current project** - uses CLI for Microsoft 365 to rename your project in the following places: package.json, .yo-rc.json, package-solution.json, deploy-azure-storage.json and README.md. When specified it will also generate a new solution ID.
+- **Grant API permissions** - uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project
+- **Deploy project** - this action will only work when the user is logged in to tenant and the sppkg file is present. The action will deploy the project to the tenant app catalog.
+- **Add new component** - allows scaffolding a new SPFx project as a new component of the currently opened project
+- **CI/CD GitHub Workflow** - this action will allow you to generate yaml GitHub workflow that uses CLI for Microsoft 365 GitHub actions to bundle, package, and deploy your project to an app catalog on every code push. It uses CLI for Microsoft 365 under the hood.
+- **Open sample/scenario galleries of the SPFx web part, extensions or ACEs projects**
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/3cb050e2-1939-43c5-9675-772fc74a6882)
+![image](https://github.com/pnp/vscode-viva/assets/58668583/004c79d5-3e8d-4d11-8b6c-3520bd9eadda)
 
 ## 8️⃣ Help and feedback section
 
 The help and feedback section is a group of links that will redirect the user to documentation, learning paths, ACE designer, MS Graph Explorer, PnP Discord channel, Viva Connections Toolkit repo, and many more.
 
-![image](https://github.com/pnp/vscode-viva/assets/58668583/08372d24-cb4a-4eb2-b709-6f920e72994d)
+![image](https://github.com/pnp/vscode-viva/assets/58668583/61a87f0b-5586-4015-8bb4-29a5eed6225d)
 
 ## 📃 Commands
 
@@ -74,13 +77,15 @@ viva-connections-toolkit.installDependencies | Install dependencies |   |  
 viva-connections-toolkit.createProject | Create new project |   |  
 viva-connections-toolkit.addToProject | Add component to project |   | commandPalette
 viva-connections-toolkit.executeTerminalCommand | Execute terminal command |   | commandPalette
-viva-connections-toolkit.upgradeSolution | Upgrade solution to latest SPFx version |   | commandPalette
-viva-connections-toolkit.deploySolution | Viva Connections Toolkit: Deploy the solution |   | explorer/context
-viva-connections-toolkit.showACESampleGallery | Viva Connections Toolkit: Open the Adaptive Card Extensions (ACEs) Samples gallery |   |  
-viva-connections-toolkit.showACEScenariosGallery | Viva Connections Toolkit: Open the Adaptive Card Extensions (ACEs) Scenarios gallery |   |  
-viva-connections-toolkit.showExtensionsSampleGallery | Viva Connections Toolkit: Open the SharePoint Framework Client-Side Web Part Samples gallery |   |  
-viva-connections-toolkit.showWebpartSampleGallery | Viva Connections Toolkit: Open the SharePoint Framework Extensions Samples gallery |   |  
-viva-connections-toolkit.validateSolution | Validate current solution |   | commandPalette
+viva-connections-toolkit.upgradeProject | Upgrade project to latest SPFx version |   | commandPalette
+viva-connections-toolkit.deployProject | Deploy the project |   | explorer/context
+viva-connections-toolkit.showACESampleGallery | Open the Adaptive Card Extensions (ACEs) Samples gallery |   |  
+viva-connections-toolkit.showACEScenariosGallery | Open the Adaptive Card Extensions (ACEs) Scenarios gallery |   |  
+viva-connections-toolkit.showExtensionsSampleGallery | Open the SharePoint Framework Client-Side Web Part Samples gallery |   |  
+viva-connections-toolkit.showWebpartSampleGallery | Open the SharePoint Framework Extensions Samples gallery |   |  
+viva-connections-toolkit.validateProject | Validate project |   | commandPalette
+viva-connections-toolkit.renameProject | Rename project |   |  
+viva-connections-toolkit.grantAPIPermissions | Grant API permissions |   |  
+viva-connections-toolkit.pipelineGitHub | Generate GitHub CI/CD workflow |   |  
 viva-connections-toolkit.login | Sign in to M365 |   |  
 viva-connections-toolkit.logout | Sign out from M365 |   | view/item/context
-
