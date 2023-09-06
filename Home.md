@@ -1,3 +1,7 @@
+## ⚠️ Please be aware ⚠️
+
+The wiki content is currently updated to the latest Pre-Release of the VS Code extension which is v1.1.3. This is a temporary state due to the upcoming v2 release.
+
 ## 👋 Intro
 
 [Viva Connections Toolkit](https://marketplace.visualstudio.com/items?itemName=m365pnp.viva-connections-toolkit) is a Visual Studio Code extension that aims to boost your productivity in developing and managing [SharePoint Framework solutions](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview?WT.mc_id=m365-15744-cxa) helping at every stage of your development flow, from setting up your development workspace to deploying a solution straight to your tenant without the need to leave VS Code 🚀.
