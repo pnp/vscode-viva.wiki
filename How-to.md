@@ -30,9 +30,15 @@ Viva Connections Toolkit allows the creation of a new SPFx project using the sam
 
 ## 5️⃣ Login to your tenant and retrieve environment details
 
-The extension also allows you to log in to your Microsoft 365 tenant using [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/). Thanks to that the extension will retrieve helpful URLs from your tenant like the link to SharePoint and App Catalog.
+The extension also allows you to log in to your Microsoft 365 tenant using [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/). 
 
-Login-in is also required for some actions to work properly like the deploy action.
+![image](https://github.com/pnp/vscode-viva/assets/58668583/8f955832-2caf-4b51-84e4-254603ee1ad2)
+
+Thanks to that the extension will retrieve helpful URLs from your tenant like the link to SharePoint main site and tenant level App Catalog as well as site level.
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/7f8f7c59-2c24-488d-92cc-4b9eaa33f1ae)
+
+Login-in is also required for some actions to work properly like the deploy action which allows to upload the .sppkg file to the tenant or site level App Catalog.
 
 Additionally, when an SPFx project is opened the extension will check serve.json file and suggest updating it to set the initialPage property based on the currently logged-in tenant.
 
