@@ -72,6 +72,8 @@ Uses CLI for Microsoft 365 to create a `.md` report validation report against th
 
 Uses CLI for Microsoft 365 to rename your project in the following places: package.json, .yo-rc.json, package-solution.json, deploy-azure-storage.json and README.md. When specified it will also generate a new solution ID.
 
+![image](https://github.com/pnp/vscode-viva/assets/58668583/831d3542-628c-4aaf-9df5-270e14da0167)
+
 ### Grant API permissions
 
 Uses CLI for Microsoft 365 to grant all API permissions specified in the package-solution.json of the current project.
