@@ -22,6 +22,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
     - [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/Login-to-your-tenant-&-retrieve-environment-details)
     - [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/Gulp-tasks)
     - [Actions](https://github.com/pnp/vscode-viva/wiki/Actions)
+    - [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/Help-and-feedback-section)
     - [Commands](https://github.com/pnp/vscode-viva/wiki/Commands)
 
 ## 👍 Power of the community
