@@ -1,5 +1,3 @@
-## 1️⃣ Welcome experience
-
 When the extension is used in a non-SPFx project it will show a 'welcome experience' view. The aim of this view is to provide easy path and guidance for the developer to kick-start a new SPFx project.
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/a2364f66-9588-4114-ae63-799f0109855f)
