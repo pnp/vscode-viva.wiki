@@ -16,6 +16,8 @@ The VS Code extension allows you to validate if your local workspace meets the n
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/3066246c-422f-451c-837b-d75d7fe8ec2b)
 
+Check it out in action 👇
+
 https://github.com/pnp/vscode-viva/assets/58668583/b39397cb-cef6-4dd5-ba01-8cbc192cf580
 
 ## 3️⃣ Don't start from scratch - sample galleries
@@ -24,13 +26,21 @@ Using the VS Code extension you may browse and pick the sample you are intereste
 
 ![create-base-on-spfx-webpart](https://github.com/pnp/vscode-viva/assets/58668583/ab81ff4b-d1ae-40cd-94a0-a59fadddfd69)
 
+It is also possible to use sample galleries outside of the welcome experience view. When within an SPFx project in the Actions section you may find options to open the gallery view of each type.
+
+![image](https://github.com/pnp/vscode-viva/assets/58668583/74e34886-8789-403b-8e77-5ee3cc7cfcbb)
+
+Check it out in action 👇
+
+https://github.com/pnp/vscode-viva/assets/58668583/7cbfe5d9-4d53-4c7f-9a3c-90d4157d279b
+
 ## 4️⃣ Scaffold a new SPFx project
 
-Viva Connections Toolkit allows the creation of a new SPFx project using the same scaffolding steps as the Yeoman generator. 
+Viva Connections Toolkit allows the creation of a new SPFx project using the same scaffolding steps as the official SharePoint Framework Yeoman generator.
 
 ![create-a-new-project](https://github.com/pnp/vscode-viva/assets/58668583/ee76230a-0dd1-48af-ad19-1c1e8fef29c6)
 
-## 5️⃣ Login to your tenant and retrieve environment details
+## 5️⃣ Login to your tenant & retrieve environment details
 
 The extension also allows you to log in to your Microsoft 365 tenant using [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/). 
 
@@ -60,9 +70,15 @@ It is possible to:
 
 ### Upgrade project
 
-Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension.
+Uses CLI for Microsoft 365 to create a `.md` report with upgrade guidance to the latest supported SPFx version by the extension. The upgrade guidance provides optional as well as required steps a user needs to take manually in order to upgrade the project. At the end of the guidance file, the user may find a summary of the steps in a single script and a couple of manual steps that need to be taken
 
 ![image](https://github.com/pnp/vscode-viva/assets/58668583/b254ff5c-d81f-42b5-82dd-a424938323ca)
+
+Check it out in action 👇
+
+https://github.com/pnp/vscode-viva/assets/58668583/2190fa02-d4df-48a7-b508-ba733fffe48d
+
+For more information check out the [spfx project upgrade command](https://pnp.github.io/cli-microsoft365/cmd/spfx/project/project-upgrade) in the CLI for Microsoft 365 docs.
 
 ### Validate current project
 
