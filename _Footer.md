@@ -1,0 +1,1 @@
+Check out the other resources we have in the [what you may find on the wiki](https://github.com/pnp/vscode-viva/wiki#-what-you-may-find-on-the-wiki) section.
