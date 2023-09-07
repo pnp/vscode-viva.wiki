@@ -15,5 +15,5 @@ The section provides the following links:
 - [Join the Microsoft 365 Developer Program](https://developer.microsoft.com/en-us/microsoft-365/dev-program)
 - [Microsoft 365 & Power Platform Community Home](https://pnp.github.io/)
 - [Join the Microsoft 365 & Power Platform Community Discord Server](https://aka.ms/community/discord)
-- [Wiki](https://github.com/pnp/vscode-viva/wiki/How-to)
+- [Wiki](https://github.com/pnp/vscode-viva/wiki)
 - [Report an issue](https://github.com/pnp/vscode-viva/issues/new/choose)
