@@ -23,6 +23,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
     - [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/Gulp-tasks)
     - [Actions](https://github.com/pnp/vscode-viva/wiki/Actions)
     - [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/Help-and-feedback-section)
+    - [Coding Snippets](https://github.com/pnp/vscode-viva/wiki/Coding-Snippets)
     - [Commands](https://github.com/pnp/vscode-viva/wiki/Commands)
 
 ## 👍 Power of the community
