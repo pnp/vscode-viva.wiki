@@ -1,9 +1,3 @@
-## ⚠️ Please be aware ⚠️
-
-The wiki content is currently updated to the latest Pre-Release of the VS Code extension which is v1.1.3. This is a temporary state due to the upcoming v2 release.
-
-⚒️👷 Work in progress
-
 ## 👋 Intro
 
 [Viva Connections Toolkit](https://marketplace.visualstudio.com/items?itemName=m365pnp.viva-connections-toolkit) is a Visual Studio Code extension that aims to boost your productivity in developing and managing [SharePoint Framework solutions](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview?WT.mc_id=m365-15744-cxa) helping at every stage of your development flow, from setting up your development workspace to deploying a solution straight to your tenant without the need to leave VS Code 🚀.
@@ -21,7 +15,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
     - 3 [Scaffolding](https://github.com/pnp/vscode-viva/wiki/4.3-Scaffolding)
     - 4 [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/4.4-Login-to-your-tenant-&-retrieve-environment-details)
     - 5 [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/4.5-Gulp-tasks)
-    - 6 [Actions](https://github.com/pnp/vscode-viva/wiki/4.6-Actions) ⚒️👷 Work in progress
+    - 6 [Actions](https://github.com/pnp/vscode-viva/wiki/4.6-Actions)
     - 7 [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/4.7-Help-and-feedback-section)
     - 8 [Coding snippets](https://github.com/pnp/vscode-viva/wiki/4.8-Coding-Snippets)
     - 9 [Commands](https://github.com/pnp/vscode-viva/wiki/4.9-Commands)
