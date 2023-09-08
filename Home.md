@@ -17,7 +17,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
 3. [Technical reference](https://github.com/pnp/vscode-viva/wiki/3.-Technical-reference) - Get into the technical details of the tool 
 4. Get to know all the extension features:
     - 1 [Welcome experience](https://github.com/pnp/vscode-viva/wiki/4.1-Welcome-experience)
-    - 2 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/3.2-Validate-and-set-up-a-local-workspace)
+    - 2 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/4.2-Validate-and-set-up-a-local-workspace)
     - 3 [Scaffolding](https://github.com/pnp/vscode-viva/wiki/4.3-Scaffolding)
     - 4 [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/4.4-Login-to-your-tenant-&-retrieve-environment-details)
     - 5 [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/4.5-Gulp-tasks)
