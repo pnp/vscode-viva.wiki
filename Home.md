@@ -16,15 +16,15 @@ All of that is possible due to the awesome work done by the [PnP community](http
 2. [Marketing resources](https://github.com/pnp/vscode-viva/wiki/Marketing-resources) - Take w while to recheck the articles and movies presenting the tool in action
 3. [Technical reference](https://github.com/pnp/vscode-viva/wiki/Technical-reference) - Get into the technical details of the tool 
 4. Get to know all the extension features:
-    1. [Welcome experience](https://github.com/pnp/vscode-viva/wiki/Welcome-experience)
-    2. [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/Validate-and-set-up-a-local-workspace)
-    3. [Scaffolding](https://github.com/pnp/vscode-viva/wiki/Scaffolding)
-    4. [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/Login-to-your-tenant-&-retrieve-environment-details)
-    5. [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/Gulp-tasks)
-    6. [Actions](https://github.com/pnp/vscode-viva/wiki/Actions)
-    7. [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/Help-and-feedback-section)
-    8. [Coding snippets](https://github.com/pnp/vscode-viva/wiki/Coding-Snippets)
-    9. [Commands](https://github.com/pnp/vscode-viva/wiki/Commands)
+    - 1 [Welcome experience](https://github.com/pnp/vscode-viva/wiki/Welcome-experience)
+    - 2 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/Validate-and-set-up-a-local-workspace)
+    - 3 [Scaffolding](https://github.com/pnp/vscode-viva/wiki/Scaffolding)
+    - 4 [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/Login-to-your-tenant-&-retrieve-environment-details)
+    - 5 [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/Gulp-tasks)
+    - 6 [Actions](https://github.com/pnp/vscode-viva/wiki/Actions)
+    - 7 [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/Help-and-feedback-section)
+    - 8 [Coding snippets](https://github.com/pnp/vscode-viva/wiki/Coding-Snippets)
+    - 9 [Commands](https://github.com/pnp/vscode-viva/wiki/Commands)
 
 ## 👍 Power of the community
 
