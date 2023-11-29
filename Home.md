@@ -9,17 +9,17 @@ All of that is possible due to the awesome work done by the [PnP community](http
 1. [Get started](https://github.com/pnp/vscode-viva/wiki/1.-Get-started) - Check out how to download and get started with Viva Connections Toolkit
 2. [Marketing resources](https://github.com/pnp/vscode-viva/wiki/2.-Marketing-resources) - Take w while to recheck the articles and movies presenting the tool in action
 3. [Technical reference](https://github.com/pnp/vscode-viva/wiki/3.-Technical-reference) - Get into the technical details of the tool 
-4. [Welcome experience](https://github.com/pnp/vscode-viva/wiki/4.1-Welcome-experience)
+4. [Welcome experience](https://github.com/pnp/vscode-viva/wiki/4-Welcome-experience)
 5. Features
-    - 1 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/4.2-Validate-and-set-up-a-local-workspace)
-    - 2 [Scaffolding](https://github.com/pnp/vscode-viva/wiki/4.3-Scaffolding)
-    - 3 [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/4.4-Login-to-your-tenant-&-retrieve-environment-details)
-    - 4 [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/4.5-Gulp-tasks)
-    - 5 [Actions](https://github.com/pnp/vscode-viva/wiki/4.6-Actions)
-    - 6 [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/4.7-Help-and-feedback-section)
+    - 1 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/5.1-Validate-and-set-up-a-local-workspace)
+    - 2 [Scaffolding](https://github.com/pnp/vscode-viva/wiki/5.2-Scaffolding)
+    - 3 [Login to your tenant & retrieve environment details](https://github.com/pnp/vscode-viva/wiki/5.3-Login-to-your-tenant-&-retrieve-environment-details)
+    - 4 [Gulp tasks](https://github.com/pnp/vscode-viva/wiki/5.4-Gulp-tasks)
+    - 5 [Actions](https://github.com/pnp/vscode-viva/wiki/5.5-Actions)
+    - 6 [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/5.6-Help-and-feedback-section)
 6. [Teams Toolkit Integration](https://github.com/pnp/vscode-viva/wiki/6-Teams-Toolkit-Integration)
-7. [Coding snippets](https://github.com/pnp/vscode-viva/wiki/4.8-Coding-Snippets)
-8. [Commands](https://github.com/pnp/vscode-viva/wiki/4.9-Commands)
+7. [Coding snippets](https://github.com/pnp/vscode-viva/wiki/7-Coding-Snippets)
+8. [Commands](https://github.com/pnp/vscode-viva/wiki/8-Commands)
 
 ## 👍 Power of the community
 
