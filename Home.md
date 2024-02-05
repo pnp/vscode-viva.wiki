@@ -19,7 +19,6 @@ All of that is possible due to the awesome work done by the [PnP community](http
     - 6 [Help and feedback section](https://github.com/pnp/vscode-viva/wiki/5.6-Help-and-feedback-section)
 6. [Teams Toolkit Integration](https://github.com/pnp/vscode-viva/wiki/6-Teams-Toolkit-Integration)
 7. [Coding snippets](https://github.com/pnp/vscode-viva/wiki/7-Coding-Snippets)
-8. [Commands](https://github.com/pnp/vscode-viva/wiki/8-Commands)
 
 ## 👍 Power of the community
 
