@@ -1,6 +1,4 @@
-The Viva Connections Toolkit comes together as a bundle with two other extensions. One of them is [SPFx Snippets](https://marketplace.visualstudio.com/items?itemName=eliostruyf.spfx-snippets) created by [Elit Struyf](https://www.eliostruyf.com/). 
-
-![image](https://github.com/pnp/vscode-viva/assets/58668583/01d0b39c-8dcb-450c-b9fa-d9ab316c637d)
+The SharePoint Framework Toolkit comes together as a bundle with two other extensions. One of them is [SPFx Snippets](https://marketplace.visualstudio.com/items?itemName=eliostruyf.spfx-snippets) created by [Elit Struyf](https://www.eliostruyf.com/). 
 
 It contains snippets for working in:
 
