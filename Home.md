@@ -30,4 +30,4 @@ If you would like to participate, the community welcomes everybody who wants to 
 
 ## 💬 Discord 
 
-Connect with us and join our [Discord server](https://aka.ms/community/discord).
+Connect with us and join our [Discord server](https://discord.gg/YtYrav2VGW).
