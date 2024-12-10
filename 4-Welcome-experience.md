@@ -3,7 +3,6 @@
 The extension automatically detects if you have a SharePoint Framework project opened. If not, it will start with a welcome experience that will guide you through the process of creating a new project and validating your local environment.
 
 ![welcome-experience](https://github.com/user-attachments/assets/8fe82698-5224-493e-bc01-46fc973694eb)
-experience.png)
 
 Directly from this view, you may create a new project from scratch or from an existing web part, extension or ACE sample, or ACE scenario.
 
