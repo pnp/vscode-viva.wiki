@@ -8,7 +8,7 @@ All of that is possible due to the awesome work done by the [PnP community](http
 
 1. [Get started](https://github.com/pnp/vscode-viva/wiki/1.-Get-started) - Check out how to download and get started with SharePoint Framework Toolkit
 2. [Marketing resources](https://github.com/pnp/vscode-viva/wiki/2.-Marketing-resources) - Take w while to recheck the articles and movies presenting the tool in action
-3. [Technical reference](https://github.com/pnp/vscode-viva/wiki/3.-Technical-reference) - Get into the technical details of the tool 
+3. [Technical reference & contributing guidance](https://github.com/pnp/vscode-viva/wiki/3.-Technical-reference-&-contributing-guidance) - Get into the technical details of the tool 
 4. [Welcome experience](https://github.com/pnp/vscode-viva/wiki/4-Welcome-experience)
 5. Features
     - 1 [Validate and set up a local workspace](https://github.com/pnp/vscode-viva/wiki/5.1-Validate-and-set-up-a-local-workspace)
