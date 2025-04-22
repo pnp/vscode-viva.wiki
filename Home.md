@@ -21,10 +21,60 @@ All of that is possible due to the awesome work done by the [PnP community](http
 7. [Coding snippets](https://github.com/pnp/vscode-viva/wiki/7-Coding-Snippets)
 8. [SPFx Toolkit GitHub Chat Participant](https://github.com/pnp/vscode-viva/wiki/8.-SPFx-Toolkit-GitHub-Chat-Participant)
 
+## 👨‍💻 Repo Maintainers 
+
+In case of assistance please do not hesitate to reach out to any of the repo maintainers for guidance or support:
+
+<table>
+  <tr>
+    <td>
+      <p>
+        <a href="https://github.com/Adam-it">
+          <img
+            src="https://avatars.githubusercontent.com/u/58668583?v=4"
+            alt="Adam Wójcik"
+            height="100px"
+          />
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/Adam-it">Adam Wójcik</a>
+      </p>
+    </td>
+    <td>
+      <p>
+        <a href="https://github.com/nicodecleyre">
+          <img
+            src="https://avatars.githubusercontent.com/u/35696168?v=4"
+            alt="Nico De Cleyre"
+            height="100px"
+          />
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/nicodecleyre">Nico De Cleyre</a>
+      </p>
+    </td>
+    <td>
+      <p>
+        <a href="https://github.com/Saurabh7019">
+          <img
+            src="https://avatars.githubusercontent.com/u/18114579?v=4"
+            alt="Saurabh Tripathi"
+            height="100px"
+          />
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/Saurabh7019">Saurabh Tripathi</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ## 👍 Power of the community
 
 This extension would not have been possible if it weren’t for the awesome work done by the [Microsoft 365 & Power Platform Community](https://pnp.github.io/). Sample gallery is populated with the contributions done by the community. Many of the functionalities of this extension like upgrading, validating, and deploying your SPFx project, would not have been possible if it wasn’t for the [CLI for Microsoft 365](https://pnp.github.io/cli-microsoft365/) tool. I would like to sincerely thank all of our awesome contributors! Creating this extension would not have been possible if it weren’t for the enormous work done by the community. You all rock 🤩.
-
 
 If you would like to participate, the community welcomes everybody who wants to build and share feedback around Microsoft 365 & Power Platform. Join one of our [community calls](https://pnp.github.io/#community) to get started and be sure to visit 👉 https://aka.ms/community/home.
 
