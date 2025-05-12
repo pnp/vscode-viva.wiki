@@ -1,7 +1,7 @@
 ## 👋 Intro
 
-> [!IMPORTANT]  
-> we are in the process of migrating our docs to https://pnp.github.io/vscode-viva/. Please try to use the webpage docs as it may have the most updated documentation as of now. The current docs here on wiki will be removed in near future.
+> [!WARNING]  
+> We are in the process of migrating our docs to https://pnp.github.io/vscode-viva/. Please try to use the webpage docs as it may have the most updated documentation as of now. The current docs here on wiki will be removed in near future.
 
 [SharePoint Framework Toolkit](https://marketplace.visualstudio.com/items?itemName=m365pnp.viva-connections-toolkit) is a Visual Studio Code extension that aims to boost your productivity in developing and managing [SharePoint Framework solutions](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview?WT.mc_id=m365-15744-cxa) helping at every stage of your development flow, from setting up your development workspace to deploying a solution straight to your tenant without the need to leave VS Code 🚀.
 
