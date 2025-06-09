@@ -1,7 +1,0 @@
-[Teams Toolkit](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) is a widely used VS Code extension that aims to help you develop solutions that will allow you to extend Microsoft Teams. Viva Connection Toolkit aims to boost your productivity in SharePoint Framework solutions that may be used to extend SharePoint, Microsoft Teams, Microsoft Viva Connections, Outlook, and Microsoft365.com. Among many awesome functionalities, Teams Toolkit allows you to create a project to extend Teams Tab with SPFx project, and that’s where both of those extensions may cooperate.
-
-![better-together](https://github.com/pnp/vscode-viva/assets/58668583/44444d01-bb55-4b89-9cc5-e29a60e9917c)
-
-SharePoint Framework Toolkit understands Teams Toolkit project and will execute all tasks and actions directly in the `src` folder, where the SPFx web part is created by Teams Toolkit.
-
-Also, SharePoint Framework Toolkit will check if an ACE component is present in your SPFx project and if so it will suggest installing [Microsoft Adaptive Card Previewer](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-adaptive-cards) to get additional support when creating ACE views.
